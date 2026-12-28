@@ -1,16 +1,13 @@
 
-/* Modern Artistic Library PWA */
 
 @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap');
 
-/* Reset */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-/* Main Theme */
 body {
     font-family: 'Outfit', sans-serif;
     background: #f8f5ef;
@@ -18,7 +15,6 @@ body {
     line-height: 1.6;
 }
 
-/* Header */
 header {
     background: #283c35;
     color: #fffaf0;
@@ -40,14 +36,12 @@ header p {
     font-weight: 300;
 }
 
-/* Main Container */
 main {
     max-width: 950px;
     margin: 40px auto;
     padding: 0 22px;
 }
 
-/* Sections */
 section {
     background: #fffefa;
     padding: 28px;
@@ -62,7 +56,6 @@ section:hover {
     box-shadow: 0 10px 25px rgba(65, 54, 39, 0.07);
 }
 
-/* Headings */
 h2 {
     color: #283c35;
     font-size: 26px;
@@ -70,7 +63,6 @@ h2 {
     margin-bottom: 20px;
 }
 
-/* Inputs */
 input {
     width: 100%;
     padding: 14px 16px;
@@ -92,7 +84,6 @@ input:focus {
     box-shadow: 0 0 0 3px rgba(189, 128, 84, 0.12);
 }
 
-/* Buttons */
 button {
     background: #bd8054;
     color: white;
@@ -114,7 +105,6 @@ button:active {
     background: #965e39;
 }
 
-/* Book Cards */
 .book-card {
     background: #faf8f3;
     border: 1px solid #eee5d8;
@@ -155,7 +145,6 @@ button:active {
     background: #963b36;
 }
 
-/* Mobile Responsive Design */
 @media (max-width: 600px) {
     header {
         padding: 38px 15px;
@@ -189,7 +178,7 @@ button:active {
     }
 }
 
-/* Accessibility */
+
 @media (prefers-reduced-motion: reduce) {
     *,
     *::before,
