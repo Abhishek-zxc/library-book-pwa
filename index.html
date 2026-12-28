@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#2563eb">
+    <title>Library Book Lookup</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+<body>
+
+    <header>
+        <h1>Library Book Lookup</h1>
+        <p>Manage and search your library books</p>
+    </header>
+
+    <main>
+        <section class="dashboard">
+            <h2>Total Books: <span id="totalBooks">0</span></h2>
+        </section>
+
+        <section class="add-section">
+            <h2>Add New Book</h2>
+
+            <input type="text" id="bookTitle" placeholder="Book Title">
+            <input type="text" id="bookAuthor" placeholder="Author">
+            <input type="text" id="bookCategory" placeholder="Category">
+
+            <button id="addBookBtn">Add Book</button>
+        </section>
+
+        <section class="search-section">
+            <h2>Search Books</h2>
+            <input type="text" id="searchInput"
+                   placeholder="Search by title or author">
+        </section>
+
+        <section class="book-section">
+            <h2>Available Books</h2>
+            <div id="bookList"></div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
